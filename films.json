@@ -1,8 +1,29 @@
 [
  {
+  "title": "F for Fake",
+  "year": "1973",
+  "stars": "",
+  "link": "https://letterboxd.com/brand0m/film/f-for-fake/",
+  "poster": "https://a.ltrbxd.com/resized/film-poster/2/2/1/1/9/22119-f-for-fake-0-150-0-225-crop.jpg?v=618578d2e6"
+ },
+ {
+  "title": "Almost Famous",
+  "year": "2000",
+  "stars": "",
+  "link": "https://letterboxd.com/brand0m/film/almost-famous/",
+  "poster": "https://a.ltrbxd.com/resized/sm/upload/8r/4k/tl/rx/mlOGVofLSyFAoVYcjVS2WRVvQjr-0-150-0-225-crop.jpg?v=ffceabaa03"
+ },
+ {
+  "title": "Trading Places",
+  "year": "1983",
+  "stars": "",
+  "link": "https://letterboxd.com/brand0m/film/trading-places/",
+  "poster": "https://a.ltrbxd.com/resized/sm/upload/qa/o0/ac/wd/jaYll3wckw6HrvTq6s2Q0a4WTGV-0-150-0-225-crop.jpg?v=5eeb418746"
+ },
+ {
   "title": "The Debut",
   "year": "2026",
-  "stars": "",
+  "stars": "★★★★½",
   "link": "https://letterboxd.com/brand0m/film/the-debut-2026/",
   "poster": "https://a.ltrbxd.com/resized/film-poster/1/2/7/5/4/9/7/1275497-the-debut-2026-0-150-0-225-crop.jpg?v=76be53a57f"
  },
@@ -257,26 +278,5 @@
   "stars": "",
   "link": "https://letterboxd.com/brand0m/film/rosemarys-baby/",
   "poster": "https://a.ltrbxd.com/resized/sm/upload/ea/vc/su/y2/fdLOXB8AysEGRL44I1RvoKiWDcW-0-150-0-225-crop.jpg?v=8e18e4f70c"
- },
- {
-  "title": "Resident Evil",
-  "year": "2026",
-  "stars": "",
-  "link": "https://letterboxd.com/brand0m/film/resident-evil-2026/",
-  "poster": "https://a.ltrbxd.com/resized/film-poster/1/3/0/2/7/1/7/1302717-untitled-resident-evil-reboot-0-150-0-225-crop.jpg?v=a688bf1bc7"
- },
- {
-  "title": "Halloweentown",
-  "year": "1998",
-  "stars": "",
-  "link": "https://letterboxd.com/brand0m/film/halloweentown/1/",
-  "poster": "https://a.ltrbxd.com/resized/film-poster/3/4/1/4/6/34146-halloweentown-0-150-0-225-crop.jpg?v=33867b48ea"
- },
- {
-  "title": "Practical Magic",
-  "year": "1998",
-  "stars": "",
-  "link": "https://letterboxd.com/brand0m/film/practical-magic/2/",
-  "poster": "https://a.ltrbxd.com/resized/film-poster/4/8/3/2/2/48322-practical-magic-0-150-0-225-crop.jpg?v=5994b961f2"
  }
 ]
